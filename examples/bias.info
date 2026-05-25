@@ -1,0 +1,47 @@
+# Bias info example
+# Example bias input data for the 3D core bias plotter.
+# Original txt: 画图/3d/bias.txt
+
+! HPR activity_bias 1
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+END
+
+! HPR activity_bias 2
+# 下面同样是 15 行，每行 15 个数
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+...
+END
+
+! HPR activity_bias 3
+...
+END
+
+! HPR activity_bias 4
+...
+END
+
+! HPR activity_bias 5
+...
+END
+
+! HPR activity_bias 6
+...
+END
+
+! HPR activity_bias 7
+...
+END
