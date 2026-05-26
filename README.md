@@ -1,5 +1,7 @@
 # Research Scripts Toolkit
 
+This repository contains every script used in my project.
+
 整理自 `D:/桌面/script` 的课题脚本集合。项目按用途分类，保留了 `original_txt/` 原始备份，并把可识别的 txt 重命名为可检索的脚本文件。
 
 ## Directory Map
